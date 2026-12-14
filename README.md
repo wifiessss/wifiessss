@@ -25,7 +25,7 @@ $\color{pink}{\text{to make right . . }}$
 
 <br><br>
 
-$\color{purple}{\text{main theme for now is wem}}$
+$\color{purple}{\text{main theme for now is wem ,}}$
 $\color{red}{\text{flame is cool too 🎀}}$
 
 
