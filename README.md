@@ -9,5 +9,8 @@
 -
 -                                      
 $\color{purple}{\text{ .                              ᴍᴀᴄᴇ ᴀᴛᴛᴀᴄᴋ ! ! }}$
-, $\color{black}{\text{how do people make these look good . . }}$
+
+
+
+# , $\color{black}{\text{how do people make these look good . . }}$
 
