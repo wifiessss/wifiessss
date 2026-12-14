@@ -50,3 +50,21 @@ $\color{white}{\text{read ! }}$
 ![Alt text](https://github.com/wifiessss/wifiessss/blob/19185ffe41c6e1173dc0e62d9dc1ce6287497c91/Untitled27_20261213214608.png)
 
 ![Alt text](https://github.com/wifiessss/wifiessss/blob/98181ed551f1fd59d1db593257167a7f672b38da/Untitled27_20261213215435.png)
+
+- $\color{pink}{\text{my birthday is on 9 / 10 and i was born in 2010 . }}$
+.
+.
+- $\color{white}{\text{i LOVE the taste of cockroach by maretu <3 }}$
+
+- $\color{pink}{\text{anyway bye bye  ! ! }}$
+
+- $\color{purple}{\text{it was hard but fun to make this though}}$
+
+- $\color{pink}{\text{ALSO SHOUTOUT TO MY BEST FRIEND }}$ $\color{yellow}{\text{ BEE ! ! }}$
+
+
+
+
+
+
+
