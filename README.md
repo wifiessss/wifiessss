@@ -2,10 +2,10 @@
 
 <table>
 <tr>
-<td width="60%" align="center" varlign="left">
+<td width="60%" align="left" varlign="left">
 
 <img src="https://github.com/wifiessss/wifiessss/blob/006930173d77aa075a28c1456b9ef73278f8b0e2/imperialfire-imperial-fire.gif" width="600">
 
 </td>
 
-<td width="40%" align="center" valign="left">
+<td width="40%" align="left" valign="left">
