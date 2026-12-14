@@ -32,7 +32,7 @@ $\color{red}{\text{flame is cool too 🎀}}$
 <br>
 
 $\color{pink}{\text{you may now}}$
-$\color{ white{\text{read ! }}$
+$\color{white}{\text{read ! }}$
 
 
 </td>
