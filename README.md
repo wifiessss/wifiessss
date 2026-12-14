@@ -21,18 +21,19 @@ $\color{purple}{\text{hello! ! my name is cruc1bl3!}}$
 $\color{pink}{\text{this is a rmk of my git,}}$
 
 $\color{white}{\text{and it took a WHILE}}$
+$\color{pink}{\text{to make right . . }}$
 
 <br><br>
 
-test
+$\color{purple}{\text{main theme for now is wem}}$
+$\color{red}{\text{flame is cool too 🎀}}$
 
-<br><br>
-
-test
 
 <br>
 
-test
+$\color{pink}{\text{you may now}}$
+$\color{ white{\text{read ! }}$
+
 
 </td>
 </tr>
