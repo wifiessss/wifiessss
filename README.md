@@ -18,7 +18,7 @@ $\color{purple}{\text{hello! ! my name is cruc1bl3!}}$
 
 <br><br>
 
-test
+$\color{pink}{\text{this is a rmk of my git,}}$
 
 <br><br>
 
