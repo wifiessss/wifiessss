@@ -12,5 +12,5 @@ $\color{purple}{\text{ .                              ᴍᴀᴄᴇ ᴀᴛᴛᴀ�
 
 
 
-# , $\color{black}{\text{how do people make these look good . . }}$
+/ , $\color{black}{\text{how do people make these look good . . }}$
 
