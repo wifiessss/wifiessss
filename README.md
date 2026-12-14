@@ -10,7 +10,7 @@
 
 <td width="40%" align="center" valign="middle">
 
-test
+$\color{purple}{\text{ꉂ(˵˃ ᗜ ˂˵)}}$
 
 <br><br>
 
