@@ -10,11 +10,11 @@
 
 <td width="40%" align="center" valign="middle">
 
-$\color{purple}{\text{ꉂ(˵˃ ᗜ ˂˵)}}$
+$\color{purple}{\text{ꉂ ( ˵ ˃  ᗜ  ˂ ˵ ) }}$
 
 <br><br>
 
-test
+$\color{purple}{\text{hello ! ! my name is cruc1bl3 , this is a revamp of my old github ! please like it . . }}$
 
 <br><br>
 
