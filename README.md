@@ -3,5 +3,5 @@
 
 
                                       ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
-                                   
-$\color{purple}{\text{                MACE ATTACK ! ! }}$
+                                      
+$\color{purple}{\text{ .                              ᴍᴀᴄᴇ ᴀᴛᴛᴀᴄᴋ ! ! }}$
