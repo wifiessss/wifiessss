@@ -14,7 +14,7 @@ $\color{purple}{\text{ꉂ ( ˵ ˃  ᗜ  ˂ ˵ ) }}$
 
 <br><br>
 
-$\color{purple}{\text{hello ! ! my name is cruc1bl3 , this is a revamp of my old github ! please like it . . }}$
+$\color{purple}{\text{hello! ! my name is cruc1bl3!}}$
 
 <br><br>
 
