@@ -1,6 +1,6 @@
 <div align="center">
 
-  $${\color{blue} text: testest }$$
+  $${\color{blue} testest }$$
   <br>
   
   
