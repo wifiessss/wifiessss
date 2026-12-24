@@ -1,8 +1,8 @@
 <div align="center">
 
-  <span style="color: AEC6CF;"> . what a malevolent blade . </span>
+  $${\color{blue} text: testest }$$
   <br>
-  <span style="color: black;">  . . .  </span>
+  
   
 
 </div>
