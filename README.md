@@ -33,14 +33,14 @@ $${\color{blue} don't\ force\ it\ on\ me\ just\ because\ you\ like\ it\ .\}$$ â˜
 
 <br>
 
-$${\color{blue} this\ is\ very\ directed\ but\ do }$$ $${\color{purple} NOT }$$ $${\color{blue} call\ me\ crux\ .\ }$$ 
+$${\color{blue} -\ this\ is\ very\ directed\ but\ do }$$ $${\color{purple} NOT }$$ $${\color{blue} call\ me\ crux\ .\ }$$ 
 
 <br>
 
-$${\color{blue} do\ not\ ship\ me\ with\ anyone\ i\ know\ .\ }$$
+$${\color{blue} -\ do\ not\ ship\ me\ with\ anyone\ i\ know\ .\ }$$
 
 <br>
 
-$${\color{blue} don't\ misgender\ me\ repeatedly\ /\ on\ purpose\ .\}$$
+$${\color{blue} -\ don't\ misgender\ me\ repeatedly\ /\ on\ purpose\ .\}$$
 
 
