@@ -31,6 +31,16 @@ $${\color{blue} -\ religion\ ?\ .\ no\ thank\ you\ .\}$$
 $${\color{blue} don't\ force\ it\ on\ me\ just\ because\ you\ like\ it\ .\}$$ ☆
 &nbsp;$${\color{blue} this\ also\ applies\ to\ anything\ that's\ problematic\ .\}$$
 
+<br>
+
 $${\color{blue} this\ is\ very\ directed\ but\ do }$$ $${\color{purple} NOT }$$ $${\color{blue} call\ me\ crux\ .\ }$$ 
+
+<br>
+
+$${\color{blue} do\ not\ ship\ me\ with\ anyone\ i\ know\ .\ }$$
+
+<br>
+
+$${\color{blue} don't\ misgender\ me\ repeatedly\ /\ on\ purpose\ .\}$$
 
 
