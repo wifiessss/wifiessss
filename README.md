@@ -25,7 +25,7 @@ $${\color{blue} ┄┈┈┄୨୧┄┈┈┄ }$$
 
 $${\color{teal} my\ lovely\ boundaries\ .\ }$$
 
- </div>
+</div>
 
 $${\color{blue} -\ religion\ ?\ .\ no\ thank\ you\ .\}$$
 $${\color{blue} don't\ force\ it\ on\ me\ just\ because\ you\ like\ it\ .\}$$
