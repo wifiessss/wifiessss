@@ -19,5 +19,17 @@ $${\color{blue} ┄┈┈┄୨୧┄┈┈┄ }$$
 
 </div>
 
-ILL FINISH IT LATER
+<br>
+<div align="center">
 
+$${\color{teal} my\ lovely\ boundaries\ .\ }$$
+
+ </div>
+
+$${\color{blue} -\ religion\ ?\ .\ no\ thank\ you\ .\}$$
+$${\color{blue} don't\ force\ it\ on\ me\ just\ because\ you\ like\ it\ .\}$$
+&nbsp;$${\color{blue} this\ also\ applies\ to\ anything\ that's\ problematic\ .\}$$
+
+test run to see if the coding above worked
+
+</div>
