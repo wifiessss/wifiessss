@@ -31,6 +31,6 @@ $${\color{blue} -\ religion\ ?\ .\ no\ thank\ you\ .\}$$
 $${\color{blue} don't\ force\ it\ on\ me\ just\ because\ you\ like\ it\ .\}$$ ☆
 &nbsp;$${\color{blue} this\ also\ applies\ to\ anything\ that's\ problematic\ .\}$$
 
-$${\color{blue} this\ is\ very\ directed\ but\ do }$$ $${\color{purple} NOT }$$ $${\color{blue} call\ me\ crux\ .\ }$$
+$${\color{blue} this\ is\ very\ directed\ but\ do }$$ $${\color{purple} NOT }$$ $${\color{blue} call\ me\ crux\ .\ }$$ ♧
 
 
