@@ -33,7 +33,7 @@ $${\color{blue} don't\ force\ it\ on\ me\ just\ because\ you\ like\ it\ .\}$$ â˜
 
 <br>
 
-$${\color{blue} -\ this\ is\ very\ directed\ but\ do }$$ $${\color{purple} NOT }$$ $${\color{blue} call\ me\ crux\ .\ }$$ 
+$${\color{blue} -\ this\ is\ very\ directed\ but\ do }$$ $${\color{teal} NOT }$$ $${\color{blue} call\ me\ crux\ .\ }$$ 
 
 <br>
 
