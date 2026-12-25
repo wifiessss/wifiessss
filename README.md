@@ -43,4 +43,6 @@ $${\color{blue} -\ do\ not\ ship\ me\ with\ anyone\ i\ know\ .\ }$$
 
 $${\color{blue} -\ don't\ misgender\ me\ repeatedly\ /\ on\ purpose\ .\}$$
 
+</div>
 
+ill add more later
