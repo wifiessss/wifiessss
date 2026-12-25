@@ -36,7 +36,7 @@ $${\color{blue} don't\ force\ it\ on\ me\ just\ because\ you\ like\ it\ .\}$$ â˜
 $${\color{blue} -\ this\ is\ very\ directed\ but\ do }$$ $${\color{purple} NOT }$$ $${\color{blue} call\ me\ crux\ .\ }$$ 
 
 <br>
-â˜…
+
 <br>
 $${\color{blue} -\ do\ not\ ship\ me\ with\ anyone\ i\ know\ .\ }$$
 
